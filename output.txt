@@ -1,0 +1,5 @@
+ outputs from diffrent models 
+
+decision tree
+Mean:  4.480114059004803
+Standard deviation:  0.8476207554896111
